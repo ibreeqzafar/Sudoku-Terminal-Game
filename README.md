@@ -131,7 +131,7 @@ Terminal-Sudoku/
 
 ## ✅ Bonus: Sudoku Checker
 
-This repository also contains the first version of the project, **`SudokuChecker.cpp`**. It takes ready-made boards and reports whether each one is correct.
+ **`SudokuChecker.cpp`**  takes ready-made boards and reports whether each one is correct.
 
 <p align="center">
   <img src="docs/sudoku-demo.gif" alt="Sudoku Checker demo: it draws a board and shows PASS or FAIL for rows, columns and 3x3 boxes" width="520">
